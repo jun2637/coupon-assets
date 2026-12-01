@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "platform": {
+    "slug": "hotelscom",
+    "name": "호텔스닷컴",
+    "mobile_only": false
+  },
+  "post": {
+    "title": "호텔스닷컴 할인코드, 할인쿠폰 2026년 12월",
+    "slug": "hotelscom-promo-code",
+    "content": "article.html",
+    "featured": "hotelscom-coupon-featured-dec.jpg",
+    "seo": {
+      "title": "호텔스닷컴 할인코드, 할인쿠폰 2026년 12월 – NH 20%·KB 15% 카드 코드 총정리",
+      "description": "호텔스닷컴 할인코드와 할인쿠폰을 공식 카드 제휴 페이지에서 확인해 정리했습니다. NH농협 zgm.휴가중카드 20%, KB국민카드 15%, 마스터카드 13%, 신한 10%, 하나 7% 코드와 12월 블랙 프라이데이 반짝 특가까지.",
+      "focus_keyword": "호텔스닷컴 할인코드"
+    }
+  },
+  "images": [
+    {
+      "file": "hotelscom-coupon-new-dec.jpg",
+      "alt": "호텔스닷컴 12월 블랙 프라이데이 반짝 특가 최대 75% 할인"
+    },
+    {
+      "file": "hotelscom-coupon-featured-dec.jpg",
+      "alt": "호텔스닷컴 할인코드 할인쿠폰 2026년 12월"
+    }
+  ],
+  "codes": "codes.tsv"
+}
