@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "platform": {
+    "slug": "kkday",
+    "name": "KKday",
+    "mobile_only": false
+  },
+  "post": {
+    "title": "KKday 할인코드, 할인쿠폰 2026년 12월",
+    "slug": "kkday-promo-code",
+    "content": "article.html",
+    "featured": "kkday-coupon-featured-dec.jpg",
+    "seo": {
+      "title": "KKday 할인코드, 할인쿠폰 2026년 12월 – 온천·동남아 35% · VISA 10%",
+      "description": "KKday 할인코드와 할인쿠폰을 공식 페이지에서 확인해 정리했습니다. 온천·동남아 35%, VISA 투어·eSIM 10%, 앱 첫 구매 최대 10%, 태국·스위스 여행지 쿠폰, 얼리버드 5%와 12월 현대카드 M포인트·신한·우리카드 혜택까지.",
+      "focus_keyword": "KKday 할인코드"
+    }
+  },
+  "images": [
+    {
+      "file": "kkday-coupon-card-dec.jpg",
+      "alt": "KKday 카드 할인 12월 현대카드 M포인트 10% 신한 우리 3%"
+    },
+    {
+      "file": "kkday-coupon-featured-dec.jpg",
+      "alt": "KKday 할인코드 할인쿠폰 2026년 12월"
+    }
+  ],
+  "codes": "codes.tsv"
+}
