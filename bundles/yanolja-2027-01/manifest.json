@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "platform": {
+    "slug": "yanolja",
+    "name": "야놀자",
+    "mobile_only": false
+  },
+  "post": {
+    "title": "야놀자 쿠폰 2027년 1월 – 국내숙소 10만원 쿠폰팩·항공 70% 할인 총정리",
+    "slug": "yanolja-coupon",
+    "content": "article.html",
+    "featured": "yanolja-coupon-featured-jan.jpg",
+    "excerpt": "야놀자(NOL) 2027년 1월 쿠폰을 공식 혜택 페이지에서 확인해 정리했습니다. 1월 3일까지 예약하는 국내숙소 10만원 쿠폰팩, 매일 10시 항공 선착순 70% 쿠폰, 티켓 최대 2만원 쿠폰팩까지 순서대로 챙기세요.",
+    "seo": {
+      "title": "야놀자 쿠폰 2027년 1월 – 국내숙소 10만원 쿠폰팩·항공 70% 할인 총정리",
+      "description": "야놀자(NOL) 2027년 1월 쿠폰을 공식 혜택 페이지에서 확인해 정리했습니다. 국내숙소 10만원 쿠폰팩(1월 3일까지), 항공 선착순 70%, 해외숙소 8% 쿠폰, 해외투어·티켓 1+1, 티켓 최대 2만원 쿠폰팩까지.",
+      "focus_keyword": "야놀자 쿠폰"
+    }
+  },
+  "images": [
+    {
+      "file": "yanolja-jan-domestic.jpg",
+      "alt": "야놀자 1월 국내숙소 10만원 쿠폰팩 겨울놀거리 제철할인"
+    },
+    {
+      "file": "yanolja-jan-flight.jpg",
+      "alt": "야놀자 1월 항공 선착순 70% 할인 쿠폰"
+    },
+    {
+      "file": "yanolja-jan-tour.jpg",
+      "alt": "야놀자 1월 해외투어 티켓 1+1 최저가 혜택"
+    },
+    {
+      "file": "yanolja-jan-ticket.jpg",
+      "alt": "야놀자 1월 티켓 최대 2만원 쿠폰팩"
+    },
+    {
+      "file": "yanolja-coupon-featured-jan.jpg",
+      "alt": "야놀자 쿠폰 2027년 1월 국내숙소 10만원 쿠폰팩"
+    }
+  ]
+}

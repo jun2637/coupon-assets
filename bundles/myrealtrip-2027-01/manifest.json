@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "platform": {
+    "slug": "myrealtrip",
+    "name": "마이리얼트립",
+    "mobile_only": false
+  },
+  "post": {
+    "title": "마이리얼트립 할인코드 2027년 1월 – 항공 30%·호텔 라이브 특가",
+    "slug": "myrealtrip-coupon",
+    "content": "article.html",
+    "featured": "myrealtrip-coupon-featured-jan.jpg",
+    "excerpt": "마이리얼트립 2027년 1월 특가를 공식 페이지에서 확인해 정리했습니다. 진에어·제주항공·트리니티항공·에어부산 최대 30% 특가 날짜, 제주신라호텔 최대 76% 라이브, 끝난 결제 할인까지 확인하세요.",
+    "seo": {
+      "title": "마이리얼트립 할인코드 2027년 1월 – 항공 30%·호텔 라이브 특가",
+      "description": "마이리얼트립 2027년 1월 할인코드와 특가를 공식 페이지에서 확인해 정리했습니다. 진에어·제주항공·트리니티항공·에어부산 항공 특가 최대 30% 날짜와 제주신라호텔 최대 76% 라이브, 끝난 카드·페이 할인까지.",
+      "focus_keyword": "마이리얼트립 할인코드"
+    }
+  },
+  "images": [
+    {
+      "file": "myrealtrip-coupon-live-jan.jpg",
+      "alt": "마이리얼트립 할인코드 1월 특가 라이브 제주신라호텔 최대 76%"
+    },
+    {
+      "file": "myrealtrip-coupon-flight-jan.jpg",
+      "alt": "마이리얼트립 항공권 할인 1월 진에어 제주항공 트리니티항공 에어부산 최대 30% 특가"
+    },
+    {
+      "file": "myrealtrip-coupon-featured-jan.jpg",
+      "alt": "마이리얼트립 할인코드 2027년 1월"
+    }
+  ],
+  "codes": "codes.tsv"
+}

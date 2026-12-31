@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "platform": {
+    "slug": "tripcom",
+    "name": "트립닷컴",
+    "mobile_only": false
+  },
+  "post": {
+    "title": "트립닷컴 할인코드 2027년 1월 | 항공, 호텔 할인코드 모음",
+    "slug": "tripcom-promo-code",
+    "content": "article.html",
+    "featured": "tripcom-coupon-featured-jan.jpg",
+    "excerpt": "트립닷컴 2027년 1월 할인코드를 공식 페이지에서 확인해 정리했습니다. 매일 11시 최대 50% 쿠폰, VISA 삼성카드 호텔 15%·항공 10%, 마스터카드 해외 호텔 15%, KB·BC·VISA 카드 코드까지 모았습니다.",
+    "seo": {
+      "title": "트립닷컴 할인코드 2027년 1월 | 항공, 호텔 할인코드 모음",
+      "description": "트립닷컴 2027년 1월 할인코드를 공식 페이지에서 확인해 정리했습니다. 요즘은 다 트립이야 매일 11시 최대 50% 쿠폰, VISA 삼성카드 호텔 15%·항공 10%, 마스터카드 해외 호텔 15%, 트립타임 호텔 4만원까지.",
+      "focus_keyword": "트립닷컴 할인코드"
+    }
+  },
+  "images": [
+    {
+      "file": "tripcom-coupon-promo-jan.jpg",
+      "alt": "트립닷컴 할인코드 1월 요즘은 다 트립이야 매일 11시 항공 호텔 최대 50% 쿠폰"
+    },
+    {
+      "file": "tripcom-coupon-card-jan.jpg",
+      "alt": "트립닷컴 카드 할인코드 1월 VISA 삼성카드 마스터카드 호텔 15% 항공 10%"
+    },
+    {
+      "file": "tripcom-coupon-flight-jan.jpg",
+      "alt": "트립닷컴 항공권 할인코드 1월 VISA 삼성카드 SMVISA10 10% 할인"
+    },
+    {
+      "file": "tripcom-coupon-stay-jan.jpg",
+      "alt": "트립닷컴 숙소 쿠폰 1월 45만원 이상 최대 3만원 할인"
+    },
+    {
+      "file": "tripcom-coupon-featured-jan.jpg",
+      "alt": "트립닷컴 할인코드 2027년 1월"
+    }
+  ],
+  "codes": "codes.tsv"
+}
