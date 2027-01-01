@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "platform": {
+    "slug": "kkday",
+    "name": "KKday",
+    "mobile_only": false
+  },
+  "post": {
+    "title": "KKday 할인코드, 할인쿠폰 2027년 1월",
+    "slug": "kkday-promo-code",
+    "content": "article.html",
+    "excerpt": "2027년 1월 KKday 할인코드와 할인쿠폰을 공식 프로모션 페이지에서 확인해 정리했습니다. 겨울여행 투어·체험 35%, 신규회원 50%, 해외상품 8%, VISA 투어·eSIM 10%와 현대·신한·우리카드 혜택까지 골라 보세요.",
+    "featured": "kkday-coupon-featured-jan.jpg",
+    "seo": {
+      "title": "KKday 할인코드, 할인쿠폰 2027년 1월 – 겨울여행 35% · VISA 10%",
+      "description": "2027년 1월 KKday 할인코드와 할인쿠폰을 공식 페이지에서 확인해 정리했습니다. 겨울여행 35%, 신규회원 50%, 해외상품 8%, VISA 투어·eSIM 10%, 태국·JR 동일본 쿠폰과 현대카드 M포인트·신한 5%·우리 3% 혜택까지.",
+      "focus_keyword": "KKday 할인코드"
+    }
+  },
+  "images": [
+    {
+      "file": "kkday-coupon-winter-jan.jpg",
+      "alt": "KKday 할인코드 1월 겨울여행 투어 체험 35% KSTOUR65"
+    },
+    {
+      "file": "kkday-coupon-newmember-jan.jpg",
+      "alt": "KKday 신규회원 할인쿠폰 1월 겨울여행 50% KSNEW50"
+    },
+    {
+      "file": "kkday-coupon-card-jan.jpg",
+      "alt": "KKday 카드 할인 1월 현대카드 M포인트 10% 신한 5% 우리 3%"
+    },
+    {
+      "file": "kkday-coupon-featured-jan.jpg",
+      "alt": "KKday 할인코드 할인쿠폰 2027년 1월"
+    }
+  ],
+  "codes": "codes.tsv"
+}
