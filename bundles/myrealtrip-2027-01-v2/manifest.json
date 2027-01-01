@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "platform": {
+    "slug": "myrealtrip",
+    "name": "마이리얼트립",
+    "mobile_only": false
+  },
+  "post": {
+    "title": "마이리얼트립 할인코드 2027년 1월 – 항공 30%·결제 할인 12만원",
+    "slug": "myrealtrip-coupon",
+    "content": "article.html",
+    "excerpt": "마이리얼트립 2027년 1월 할인을 공식 페이지에서 확인해 정리했습니다. 카카오페이×삼성·NH농협카드 최대 12만원, BC카드 6만원, 해외 항공권 8개 카드 최대 20%, 진에어·제주항공 등 최대 30% 특가 날짜까지 확인하세요.",
+    "featured": "myrealtrip-coupon-featured-jan.jpg",
+    "seo": {
+      "title": "마이리얼트립 할인코드 2027년 1월 – 항공 30%·결제 할인 12만원",
+      "description": "마이리얼트립 2027년 1월 할인코드와 결제 할인을 공식 페이지에서 확인해 정리했습니다. 카카오페이×삼성·NH농협카드 최대 12만원, BC카드 6만원, 해외 항공권 카드 최대 20%, 진에어·제주항공·에어부산 최대 30% 특가 날짜까지.",
+      "focus_keyword": "마이리얼트립 할인코드"
+    }
+  },
+  "images": [
+    {
+      "file": "myrealtrip-coupon-live-jan.jpg",
+      "alt": "마이리얼트립 할인코드 1월 특가 라이브 제주신라호텔 최대 76%"
+    },
+    {
+      "file": "myrealtrip-coupon-flight-jan.jpg",
+      "alt": "마이리얼트립 항공권 할인 1월 진에어 제주항공 트리니티항공 에어부산 최대 30% 특가"
+    },
+    {
+      "file": "myrealtrip-coupon-featured-jan.jpg",
+      "alt": "마이리얼트립 할인코드 2027년 1월"
+    }
+  ],
+  "codes": "codes.tsv"
+}
