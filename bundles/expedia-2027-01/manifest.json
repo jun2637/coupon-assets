@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "platform": {
+    "slug": "expedia",
+    "name": "익스피디아",
+    "mobile_only": false
+  },
+  "post": {
+    "title": "익스피디아 할인코드, 할인쿠폰 2027년 1월",
+    "slug": "expedia-promo-code",
+    "content": "article.html",
+    "excerpt": "2027년 1월 익스피디아 할인코드와 할인쿠폰을 공식 카드 제휴 페이지에서 확인해 정리했습니다. NH농협·마스터카드 일본 여행 12%, KB국민·신한·하나카드 9%, NH농협·마스터카드·아멕스 8%까지 카드별로 골라 보세요.",
+    "featured": "expedia-coupon-featured-jan.jpg",
+    "seo": {
+      "title": "익스피디아 할인코드, 할인쿠폰 2027년 1월 – 일본 12%·카드사 9% 총정리",
+      "description": "2027년 1월 익스피디아 할인코드와 할인쿠폰을 공식 카드 제휴 페이지에서 확인해 정리했습니다. NH농협·마스터카드 일본 여행 12%, KB국민·신한·하나 9%, NH농협·마스터카드·아멕스 8%, 롯데 7% 코드와 기간, 사용법까지.",
+      "focus_keyword": "익스피디아 할인코드"
+    }
+  },
+  "images": [
+    {
+      "file": "expedia-coupon-japan-jan.jpg",
+      "alt": "익스피디아 일본 호텔 할인코드 NHCARD12 MASTERKR12 12% 할인"
+    },
+    {
+      "file": "expedia-coupon-9-jan.jpg",
+      "alt": "익스피디아 할인코드 KB국민 신한 하나카드 9% 할인"
+    },
+    {
+      "file": "expedia-coupon-card-jan.jpg",
+      "alt": "익스피디아 카드 할인 NH농협카드 NHCARD8 8% 롯데카드 LOCA7 7%"
+    },
+    {
+      "file": "expedia-coupon-featured-jan.jpg",
+      "alt": "익스피디아 할인코드 할인쿠폰 2027년 1월"
+    }
+  ],
+  "codes": "codes.tsv"
+}
